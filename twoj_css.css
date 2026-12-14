@@ -1,0 +1,52 @@
+body { background-color: #f4f6f9; }
+
+.navbar { min-height: 50px; font-size: 16px; }
+
+.sekcja1 {
+    height: auto; width: auto; text-align: left;
+    border: 2px solid #0d6efd; border-radius: 8px;
+    margin-top: 65px; margin-left: 15px; margin-right: 15px; margin-bottom: 15px;
+    padding: 20px; background-color: #ffffff;
+}
+
+.page-footer {
+    min-height: 34px; width: auto; font-size: 13px; color: #0d6efd;
+    border: solid 1px #0d6efd;
+    margin-left: 15px; margin-right: 15px; margin-bottom: 10px;
+    padding: 6px 12px; text-align: center; border-radius: 6px;
+}
+
+.cloud-thumb {
+    width: 72px;
+    height: 54px;
+    object-fit: cover;
+    border-radius: 4px;
+    cursor: pointer;
+    border: 1px solid #dee2e6;
+    transition: transform 0.15s ease;
+}
+
+.cloud-thumb:hover {
+    transform: scale(1.06);
+}
+
+.cloud-media-audio {
+    max-width: 240px;
+    height: 34px;
+}
+
+.cloud-media-video {
+    max-width: 220px;
+    max-height: 130px;
+    border-radius: 4px;
+    background: #000;
+}
+
+.file-link {
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.file-link:hover {
+    text-decoration: underline;
+}
